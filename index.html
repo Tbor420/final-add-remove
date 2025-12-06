@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Management</title>
+
+    <!-- EXTERNAL CSS -->
+    <link rel="stylesheet" href="design.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>
+            User Management
+            <button class="toggle-btn" onclick="toggleTheme()">Dark Mode</button>
+        </h2>
+
+        <input type="text" id="name" placeholder="Enter name">
+        <input type="email" id="email" placeholder="Enter email">
+
+        <button class="add-btn" onclick="addUser()">Add User</button>
+
+        <div id="userList"></div>
+    </div>
+
+    <!-- EXTERNAL JS -->
+    <script src="script.js"></script>
+
+</body>
+</html>
